@@ -1,0 +1,14 @@
+{
+  "name": "@st4rboy/ai-command-center",
+  "version": "1.0.0",
+  "description": "AI Command Center Dashboard — Streamlit UI",
+  "private": true,
+  "scripts": {
+    "build": "python -c \"import py_compile; py_compile.compile('app.py', doraise=True); print('app.py OK')\"",
+    "dev": "streamlit run app.py",
+    "start": "streamlit run app.py --server.headless=true",
+    "lint": "python -m ruff check .",
+    "test": "python -m pytest smoke_test.py -v",
+    "clean": "python -c \"import shutil, os; [shutil.rmtree(d) for d in ['__pycache__', '.pytest_cache', '.mypy_cache', '.ruff_cache'] if os.path.isdir(d)]; print('cleaned')\""
+  }
+}

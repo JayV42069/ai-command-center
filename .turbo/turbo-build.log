@@ -1,0 +1,5 @@
+
+> @st4rboy/ai-command-center@1.0.0 build F:\New AI project\ai-command-center
+> python -c "import py_compile; py_compile.compile('app.py', doraise=True); print('app.py OK')"
+
+app.py OK
